@@ -98,7 +98,6 @@
     current
   )
 )
-
 ;; Update exchange rate (only owner)
 (define-public (update-exchange-rate 
     (currency (string-ascii 10))
