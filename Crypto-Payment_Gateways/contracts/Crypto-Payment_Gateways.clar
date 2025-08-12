@@ -241,7 +241,6 @@
     (ok true)
   )
 )
-
 ;; Admin function to update gateway fee
 (define-public (set-gateway-fee (new-fee-percent uint))
   (begin
