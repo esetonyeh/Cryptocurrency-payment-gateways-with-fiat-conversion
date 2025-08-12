@@ -152,7 +152,6 @@
     (ok payment-id)
   )
 )
-
 ;; Process payment (transfer STX to contract)
 (define-public (process-payment (payment-id uint))
   (let (
