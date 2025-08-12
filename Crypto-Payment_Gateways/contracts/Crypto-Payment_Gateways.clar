@@ -194,7 +194,6 @@
     (ok true)
   )
 )
-
 ;; Merchant withdrawal
 (define-public (withdraw-balance (merchant-id (string-ascii 64)) (amount uint))
   (let (
