@@ -216,7 +216,6 @@
     (ok amount)
   )
 )
-
 ;; Refund payment (only merchant owner)
 (define-public (refund-payment (payment-id uint))
   (let (
