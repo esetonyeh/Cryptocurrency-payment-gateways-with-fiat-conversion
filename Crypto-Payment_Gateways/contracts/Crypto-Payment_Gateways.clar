@@ -37,7 +37,6 @@
     fee-rate: uint  ;; Custom fee rate for this merchant
   }
 )
-
 ;; Payment records
 (define-map payments
   { payment-id: uint }
