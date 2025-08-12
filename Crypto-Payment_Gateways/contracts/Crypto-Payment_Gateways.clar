@@ -114,7 +114,6 @@
     ))
   )
 )
-
 ;; Create a payment request
 (define-public (create-payment
     (merchant-id (string-ascii 64))
