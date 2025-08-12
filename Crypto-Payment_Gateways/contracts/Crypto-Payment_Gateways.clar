@@ -91,7 +91,6 @@
     ))
   )
 )
-
 ;; Helper function to get current timestamp
 (define-private (get-current-timestamp)
   (let ((current (var-get timestamp-counter)))
