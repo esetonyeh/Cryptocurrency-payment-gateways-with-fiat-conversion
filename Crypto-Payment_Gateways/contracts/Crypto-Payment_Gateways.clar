@@ -71,7 +71,6 @@
 )
 
 ;; Public Functions
-
 ;; Register a new merchant
 (define-public (register-merchant 
     (merchant-id (string-ascii 64))
